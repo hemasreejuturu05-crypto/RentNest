@@ -149,3 +149,4 @@ Socket connections authenticate on handshake using `auth: { token }`.
    npm run lint
    npm run build
    ```
+project documentation: https://drive.google.com/file/d/1x28mhYLYXNM6luci_qLKiJ66fglK9ZRI/view?usp=drive_link
